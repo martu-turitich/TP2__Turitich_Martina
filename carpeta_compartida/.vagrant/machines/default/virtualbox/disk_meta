@@ -1,0 +1,1 @@
+{"disk":[{"uuid":"5cfe0d8f-3810-49e2-ba44-3aa8a9639366","port":"2","device":"0","name":"extra_storage","controller":"SCSI"},{"uuid":"3635b28b-5653-4882-8e4d-71efed2846dd","port":"3","device":"0","name":"extra_storage2","controller":"SCSI"}],"floppy":[],"dvd":[]}

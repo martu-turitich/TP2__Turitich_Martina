@@ -1,0 +1,52 @@
+    1  pwd
+    2  sudo fdisk -l
+    3  exit
+    4  pwd
+    5  clear
+    6  lsblk
+    7  uudplsblklslssexiteexexett
+    8  sudo fdisk /dev/sdb
+    9  lsblk
+   10  sudo fdisk /dev/sdd
+   11  free
+   12  free -h
+   13  sudo mkswap/dev/sdd1
+   14  sudo mkswap /dev/sdd1
+   15  free -h
+   16  sudo swapon /dev/sdd1
+   17  free -h
+   18  swapon -s
+   19  cat /proc/swaps
+   20  sudo fdisk /dev/sdc
+   21  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sedd6 /dev/sdc1 /dev/sdc2
+   22  sudo pvcreate /dev/sdd6
+   23  sudo pvs
+   24  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   25  sudo vgs
+   26  sudo pvs
+   27  sudo vgcreate vg_web /dev/sdc2
+   28  sudo pvs
+   29  sudo lvcreate -L 1G vg_web -n lv_web1
+   30  sudo lvcreate -L 512M vg_web -n lv_web2
+   31  sudo lvcreate -L 512M vg_web -n lv_web3
+   32  sudo lvs
+   33  sudo pvs
+   34  sudo fdisk -l
+   35  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   36  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   37  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   38  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   39  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   40  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   41  git clone https://github.com/martu-turitich/TP2_Turitich_Martina.git
+   42  cd TP2_Turitich_Martina
+   43  cd ..
+   44  sudo pvs > pvs.txt 
+   45  sudo vgs > vgs.txt
+   46  sudo lvs > lvs.txt
+   47  history > historial_lvm.txt
+   48  ls -l
+   49  git add .
+   50  git commit -m "Entrega del T2 - Martina Turitich - D113"
+   51  git init
+   52  git remote add origin https://github.com/martu-turitich/TP2_Turitich_Martina.git
